@@ -7,8 +7,6 @@
   </a>
 </div>
 
-<p align="center">At <strong>Goldman Sachs</strong>, I build Java services that process margin agreements.</p>
-
 <p align="center">
   <a href="https://www.yuqi.site/"><picture><source media="(max-width: 539px)" srcset="assets/portfolio-compact.svg" width="122" height="36"><source media="(max-width: 1090px)" srcset="assets/portfolio-compact.svg"><img src="assets/portfolio.svg" alt="Visit my portfolio" height="32"></picture></a>
   <a href="https://www.yuqi.site/engineering-lab"><picture><source media="(max-width: 539px)" srcset="assets/lab-compact.svg" width="122" height="36"><source media="(max-width: 1090px)" srcset="assets/lab-compact.svg"><img src="assets/lab.svg" alt="Engineering Lab" height="32"></picture></a>
