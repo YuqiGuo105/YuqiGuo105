@@ -18,7 +18,7 @@ I’m a software engineer at **Goldman Sachs**, where I build Java services that
 
 ## Open source
 
-**[9 merged pull requests](https://github.com/search?q=is%3Apr+author%3AYuqiGuo105+is%3Amerged+repo%3Agoogle%2Fadk-java+repo%3Akubernetes-client%2Fjava+repo%3AReactiveX%2FRxJava+repo%3Aalibaba%2Fspring-ai-alibaba+repo%3Agoogle%2Flangextract+repo%3Afabric8io%2Fkubernetes-client&type=pullrequests) across 6 projects** &nbsp; · &nbsp; [Read the case study](https://www.yuqi.site/work-single/0470298d-c74d-4d4b-be33-d948b033002a)
+**[Highlighted contributions](https://github.com/search?q=is%3Apr+author%3AYuqiGuo105+is%3Amerged+repo%3Agoogle%2Fadk-java+repo%3Akubernetes-client%2Fjava+repo%3AReactiveX%2FRxJava+repo%3Aalibaba%2Fspring-ai-alibaba+repo%3Agoogle%2Flangextract+repo%3Afabric8io%2Fkubernetes-client&type=pullrequests)** &nbsp; · &nbsp; [Read the case study](https://www.yuqi.site/work-single/0470298d-c74d-4d4b-be33-d948b033002a)
 
 <p>
   <a href="https://github.com/google/adk-java/pulls?q=is%3Apr+author%3AYuqiGuo105+is%3Amerged"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/logos/google-adk-dark.png"><img src="assets/logos/google-adk-light.png" alt="Google ADK Java contributions" height="66"></picture></a>
