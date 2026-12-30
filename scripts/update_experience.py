@@ -13,6 +13,10 @@ years = max(today.year - BASE_YEAR, 0)
 label = f"{years} year{'s' if years != 1 else ''}"
 
 text = README.read_text(encoding="utf-8")
+if "<!-- EXPERIENCE:OFF -->" in text:
+    print("Experience is hidden on this profile.")
+    raise SystemExit(0)
+
 updated, count = re.subn(
     r"(?<=<!-- EXPERIENCE:START -->).*?(?=<!-- EXPERIENCE:END -->)",
     label,

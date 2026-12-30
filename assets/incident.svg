@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="500" height="270" viewBox="0 0 500 270" role="img">
+ <title>Diagnosing a stalled notification service</title>
+ <defs>
+  <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="10" cy="10" r="1.4" fill="white" opacity=".17"/></pattern>
+  <clipPath id="cut"><rect width="500" height="270" rx="12"/></clipPath>
+  <linearGradient id="gradient" x1="0" y1="0" x2="1" y2=".7"><stop stop-color="#022e34"/><stop offset="1" stop-color="#057468"/></linearGradient>
+ </defs>
+ <g clip-path="url(#cut)">
+  <rect width="500" height="270" fill="url(#gradient)"/>
+  <rect width="500" height="270" fill="url(#dots)"/>
+
+ <path d="M0 132H65L78 109L90 156L111 48L131 201L146 132H177M328 132H370" fill="none" stroke="#59f2cc" stroke-width="5" stroke-linejoin="round"/>
+ <path d="M370 132H510" stroke="#75ddcb" stroke-width="5" stroke-dasharray="12 10"/>
+ <circle cx="248" cy="132" r="111" fill="#77fbe1" opacity=".075"/><circle cx="248" cy="132" r="91" stroke="#8fffe7" stroke-opacity=".4" stroke-width="2" fill="#045750"/>
+ <g transform="translate(191 75) scale(4.75)" fill="#fff"><path d="M1.75 3h20.5c.966 0 1.75.784 1.75 1.75v14a1.75 1.75 0 0 1-1.75 1.75H1.75A1.75 1.75 0 0 1 0 18.75v-14C0 3.784.784 3 1.75 3ZM1.5 7.412V18.75c0 .138.112.25.25.25h20.5a.25.25 0 0 0 .25-.25V7.412l-9.52 6.433c-.592.4-1.368.4-1.96 0Zm0-2.662v.852l10.36 7a.25.25 0 0 0 .28 0l10.36-7V4.75a.25.25 0 0 0-.25-.25H1.75a.25.25 0 0 0-.25.25Z"/></g>
+ <circle cx="308" cy="83" r="36" fill="#023935" stroke="#09605c" stroke-width="4"/><g transform="translate(282 54) scale(2.1666666666666665)" fill="#ffbe66"><path d="M9.836 3.244c.963-1.665 3.365-1.665 4.328 0l8.967 15.504c.963 1.667-.24 3.752-2.165 3.752H3.034c-1.926 0-3.128-2.085-2.165-3.752ZM12 8.5a.75.75 0 0 0-.75.75v4.5a.75.75 0 0 0 1.5 0v-4.5A.75.75 0 0 0 12 8.5Zm1 9a1 1 0 1 0-2 0 1 1 0 0 0 2 0Z"/></g>
+ <circle cx="371" cy="132" r="7" fill="#ffbe66"/>
+ </g>
+</svg>

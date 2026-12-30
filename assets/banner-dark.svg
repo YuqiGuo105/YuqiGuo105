@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1280 332" width="1280" height="332" role="img" aria-labelledby="title desc">
+<title id="title">Yuqi Guo · Building reliable backend and AI systems</title>
+<desc id="desc">Goldman Sachs and open source. Blue pixel blocks exchange small green messages across a distributed network.</desc>
+<defs>
+  <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="10" cy="10" r="1.7" fill="#405776"/></pattern>
+  <linearGradient id="fade"><stop stop-color="white" stop-opacity="0"/><stop offset=".33" stop-color="white" stop-opacity=".76"/><stop offset=".94" stop-color="white" stop-opacity=".76"/><stop offset="1" stop-color="white" stop-opacity=".1"/></linearGradient>
+  <mask id="mesh"><rect x="645" y="12" width="633" height="308" fill="url(#fade)"/></mask>
+  <path id="packet" d="m0 -6 12 6 -12 6 -12 -6Z" fill="#32eea3" stroke="#0d1117" stroke-width="2"/>
+  <path id="spark" d="M-6 0H6M0 -6V6" stroke="#60a3ff" stroke-width="3"/>
+  <g id="box">
+    <path d="m0 -100 100 50v100l-100 50 -100 -50V-50Z" fill="#081c44"/>
+    <g transform="matrix(1 .5 -1 .5 0 -100)">
+      <path fill="#3885ff" d="M20.4 80.4h9.2v9.2h-9.2ZM30.4 70.4h9.2v9.2h-9.2ZM60.4 90.4h9.2v9.2h-9.2ZM70.4 50.4h9.2v9.2h-9.2ZM70.4 70.4h9.2v9.2h-9.2ZM80.4 60.4h9.2v9.2h-9.2ZM90.4 30.4h9.2v9.2h-9.2ZM90.4 80.4h9.2v9.2h-9.2ZM90.4 90.4h9.2v9.2h-9.2Z"/>
+      <path fill="#5aa2ff" d="M0.4 0.4h9.2v9.2h-9.2ZM0.4 90.4h9.2v9.2h-9.2ZM10.4 20.4h9.2v9.2h-9.2ZM10.4 40.4h9.2v9.2h-9.2ZM10.4 70.4h9.2v9.2h-9.2ZM20.4 0.4h9.2v9.2h-9.2ZM20.4 10.4h9.2v9.2h-9.2ZM20.4 20.4h9.2v9.2h-9.2ZM20.4 30.4h9.2v9.2h-9.2ZM30.4 40.4h9.2v9.2h-9.2ZM40.4 0.4h9.2v9.2h-9.2ZM40.4 70.4h9.2v9.2h-9.2ZM40.4 80.4h9.2v9.2h-9.2ZM50.4 30.4h9.2v9.2h-9.2ZM50.4 80.4h9.2v9.2h-9.2ZM60.4 0.4h9.2v9.2h-9.2ZM60.4 20.4h9.2v9.2h-9.2ZM60.4 30.4h9.2v9.2h-9.2ZM60.4 50.4h9.2v9.2h-9.2ZM70.4 80.4h9.2v9.2h-9.2ZM80.4 10.4h9.2v9.2h-9.2ZM80.4 30.4h9.2v9.2h-9.2ZM80.4 90.4h9.2v9.2h-9.2ZM90.4 20.4h9.2v9.2h-9.2ZM90.4 40.4h9.2v9.2h-9.2ZM90.4 70.4h9.2v9.2h-9.2Z"/>
+      <path fill="#83c2ff" d="M0.4 10.4h9.2v9.2h-9.2ZM10.4 10.4h9.2v9.2h-9.2ZM10.4 30.4h9.2v9.2h-9.2ZM10.4 60.4h9.2v9.2h-9.2ZM30.4 0.4h9.2v9.2h-9.2ZM30.4 10.4h9.2v9.2h-9.2ZM30.4 50.4h9.2v9.2h-9.2ZM30.4 80.4h9.2v9.2h-9.2ZM40.4 10.4h9.2v9.2h-9.2ZM50.4 0.4h9.2v9.2h-9.2ZM50.4 90.4h9.2v9.2h-9.2ZM60.4 40.4h9.2v9.2h-9.2ZM60.4 70.4h9.2v9.2h-9.2ZM70.4 0.4h9.2v9.2h-9.2ZM70.4 20.4h9.2v9.2h-9.2ZM70.4 30.4h9.2v9.2h-9.2ZM70.4 60.4h9.2v9.2h-9.2ZM70.4 90.4h9.2v9.2h-9.2ZM80.4 20.4h9.2v9.2h-9.2ZM80.4 40.4h9.2v9.2h-9.2ZM80.4 70.4h9.2v9.2h-9.2ZM90.4 0.4h9.2v9.2h-9.2ZM90.4 10.4h9.2v9.2h-9.2ZM90.4 50.4h9.2v9.2h-9.2Z"/>
+      <path fill="#75b4ff" d="M0.4 70.4h9.2v9.2h-9.2ZM0.4 80.4h9.2v9.2h-9.2ZM10.4 0.4h9.2v9.2h-9.2ZM10.4 50.4h9.2v9.2h-9.2ZM10.4 80.4h9.2v9.2h-9.2ZM10.4 90.4h9.2v9.2h-9.2ZM20.4 40.4h9.2v9.2h-9.2ZM20.4 50.4h9.2v9.2h-9.2ZM20.4 60.4h9.2v9.2h-9.2ZM20.4 70.4h9.2v9.2h-9.2ZM20.4 90.4h9.2v9.2h-9.2ZM30.4 20.4h9.2v9.2h-9.2ZM30.4 90.4h9.2v9.2h-9.2ZM40.4 20.4h9.2v9.2h-9.2ZM40.4 40.4h9.2v9.2h-9.2ZM40.4 60.4h9.2v9.2h-9.2ZM40.4 90.4h9.2v9.2h-9.2ZM50.4 10.4h9.2v9.2h-9.2ZM50.4 20.4h9.2v9.2h-9.2ZM50.4 40.4h9.2v9.2h-9.2ZM50.4 50.4h9.2v9.2h-9.2ZM50.4 60.4h9.2v9.2h-9.2ZM50.4 70.4h9.2v9.2h-9.2ZM60.4 10.4h9.2v9.2h-9.2ZM60.4 60.4h9.2v9.2h-9.2ZM60.4 80.4h9.2v9.2h-9.2ZM70.4 10.4h9.2v9.2h-9.2ZM70.4 40.4h9.2v9.2h-9.2ZM80.4 50.4h9.2v9.2h-9.2ZM80.4 80.4h9.2v9.2h-9.2ZM90.4 60.4h9.2v9.2h-9.2Z"/>
+      <path fill="#a7d6ff" d="M0.4 20.4h9.2v9.2h-9.2ZM0.4 30.4h9.2v9.2h-9.2ZM0.4 40.4h9.2v9.2h-9.2ZM0.4 50.4h9.2v9.2h-9.2ZM0.4 60.4h9.2v9.2h-9.2ZM30.4 30.4h9.2v9.2h-9.2ZM30.4 60.4h9.2v9.2h-9.2ZM40.4 30.4h9.2v9.2h-9.2ZM40.4 50.4h9.2v9.2h-9.2ZM80.4 0.4h9.2v9.2h-9.2Z"/>
+    </g>
+    <g transform="matrix(1 .5 0 1 -100 -50)">
+      <path fill="#0960ea" d="M10.4 80.4h9.2v9.2h-9.2ZM10.4 90.4h9.2v9.2h-9.2ZM20.4 40.4h9.2v9.2h-9.2ZM20.4 50.4h9.2v9.2h-9.2ZM20.4 90.4h9.2v9.2h-9.2ZM30.4 70.4h9.2v9.2h-9.2ZM30.4 80.4h9.2v9.2h-9.2ZM40.4 70.4h9.2v9.2h-9.2ZM40.4 90.4h9.2v9.2h-9.2ZM50.4 40.4h9.2v9.2h-9.2ZM50.4 60.4h9.2v9.2h-9.2ZM70.4 80.4h9.2v9.2h-9.2ZM80.4 80.4h9.2v9.2h-9.2ZM80.4 90.4h9.2v9.2h-9.2ZM90.4 60.4h9.2v9.2h-9.2ZM90.4 80.4h9.2v9.2h-9.2Z"/>
+      <path fill="#247dfb" d="M0.4 0.4h9.2v9.2h-9.2ZM0.4 10.4h9.2v9.2h-9.2ZM0.4 30.4h9.2v9.2h-9.2ZM0.4 40.4h9.2v9.2h-9.2ZM0.4 50.4h9.2v9.2h-9.2ZM0.4 70.4h9.2v9.2h-9.2ZM0.4 90.4h9.2v9.2h-9.2ZM10.4 0.4h9.2v9.2h-9.2ZM10.4 50.4h9.2v9.2h-9.2ZM10.4 60.4h9.2v9.2h-9.2ZM20.4 10.4h9.2v9.2h-9.2ZM20.4 20.4h9.2v9.2h-9.2ZM20.4 60.4h9.2v9.2h-9.2ZM20.4 80.4h9.2v9.2h-9.2ZM30.4 20.4h9.2v9.2h-9.2ZM30.4 60.4h9.2v9.2h-9.2ZM30.4 90.4h9.2v9.2h-9.2ZM40.4 0.4h9.2v9.2h-9.2ZM40.4 10.4h9.2v9.2h-9.2ZM40.4 30.4h9.2v9.2h-9.2ZM40.4 40.4h9.2v9.2h-9.2ZM40.4 80.4h9.2v9.2h-9.2ZM50.4 0.4h9.2v9.2h-9.2ZM50.4 20.4h9.2v9.2h-9.2ZM50.4 30.4h9.2v9.2h-9.2ZM50.4 80.4h9.2v9.2h-9.2ZM60.4 0.4h9.2v9.2h-9.2ZM60.4 30.4h9.2v9.2h-9.2ZM60.4 40.4h9.2v9.2h-9.2ZM60.4 60.4h9.2v9.2h-9.2ZM70.4 10.4h9.2v9.2h-9.2ZM70.4 60.4h9.2v9.2h-9.2ZM70.4 70.4h9.2v9.2h-9.2ZM70.4 90.4h9.2v9.2h-9.2ZM80.4 20.4h9.2v9.2h-9.2ZM80.4 30.4h9.2v9.2h-9.2ZM80.4 70.4h9.2v9.2h-9.2Z"/>
+      <path fill="#1b70ff" d="M0.4 60.4h9.2v9.2h-9.2ZM0.4 80.4h9.2v9.2h-9.2ZM10.4 10.4h9.2v9.2h-9.2ZM10.4 30.4h9.2v9.2h-9.2ZM10.4 40.4h9.2v9.2h-9.2ZM10.4 70.4h9.2v9.2h-9.2ZM20.4 70.4h9.2v9.2h-9.2ZM30.4 0.4h9.2v9.2h-9.2ZM30.4 40.4h9.2v9.2h-9.2ZM40.4 50.4h9.2v9.2h-9.2ZM40.4 60.4h9.2v9.2h-9.2ZM50.4 10.4h9.2v9.2h-9.2ZM50.4 50.4h9.2v9.2h-9.2ZM50.4 70.4h9.2v9.2h-9.2ZM50.4 90.4h9.2v9.2h-9.2ZM60.4 10.4h9.2v9.2h-9.2ZM60.4 70.4h9.2v9.2h-9.2ZM60.4 80.4h9.2v9.2h-9.2ZM60.4 90.4h9.2v9.2h-9.2ZM70.4 0.4h9.2v9.2h-9.2ZM70.4 30.4h9.2v9.2h-9.2ZM80.4 0.4h9.2v9.2h-9.2ZM80.4 10.4h9.2v9.2h-9.2ZM80.4 40.4h9.2v9.2h-9.2ZM80.4 50.4h9.2v9.2h-9.2ZM80.4 60.4h9.2v9.2h-9.2ZM90.4 0.4h9.2v9.2h-9.2ZM90.4 20.4h9.2v9.2h-9.2ZM90.4 30.4h9.2v9.2h-9.2ZM90.4 70.4h9.2v9.2h-9.2ZM90.4 90.4h9.2v9.2h-9.2Z"/>
+      <path fill="#4598ff" d="M0.4 20.4h9.2v9.2h-9.2ZM10.4 20.4h9.2v9.2h-9.2ZM20.4 0.4h9.2v9.2h-9.2ZM20.4 30.4h9.2v9.2h-9.2ZM30.4 10.4h9.2v9.2h-9.2ZM30.4 30.4h9.2v9.2h-9.2ZM30.4 50.4h9.2v9.2h-9.2ZM40.4 20.4h9.2v9.2h-9.2ZM60.4 20.4h9.2v9.2h-9.2ZM60.4 50.4h9.2v9.2h-9.2ZM70.4 20.4h9.2v9.2h-9.2ZM70.4 40.4h9.2v9.2h-9.2ZM70.4 50.4h9.2v9.2h-9.2ZM90.4 10.4h9.2v9.2h-9.2ZM90.4 40.4h9.2v9.2h-9.2ZM90.4 50.4h9.2v9.2h-9.2Z"/>
+    </g>
+    <g transform="matrix(1 -.5 0 1 0 0)">
+      <path fill="#1340b9" d="M0.4 60.4h9.2v9.2h-9.2ZM0.4 70.4h9.2v9.2h-9.2ZM0.4 80.4h9.2v9.2h-9.2ZM20.4 50.4h9.2v9.2h-9.2ZM20.4 80.4h9.2v9.2h-9.2ZM30.4 90.4h9.2v9.2h-9.2ZM40.4 90.4h9.2v9.2h-9.2ZM50.4 40.4h9.2v9.2h-9.2ZM50.4 50.4h9.2v9.2h-9.2ZM50.4 90.4h9.2v9.2h-9.2ZM70.4 30.4h9.2v9.2h-9.2ZM70.4 70.4h9.2v9.2h-9.2ZM80.4 40.4h9.2v9.2h-9.2ZM80.4 90.4h9.2v9.2h-9.2ZM90.4 70.4h9.2v9.2h-9.2Z"/>
+      <path fill="#184ac8" d="M0.4 0.4h9.2v9.2h-9.2ZM0.4 30.4h9.2v9.2h-9.2ZM10.4 20.4h9.2v9.2h-9.2ZM10.4 50.4h9.2v9.2h-9.2ZM10.4 80.4h9.2v9.2h-9.2ZM20.4 40.4h9.2v9.2h-9.2ZM20.4 60.4h9.2v9.2h-9.2ZM20.4 90.4h9.2v9.2h-9.2ZM30.4 20.4h9.2v9.2h-9.2ZM30.4 40.4h9.2v9.2h-9.2ZM30.4 70.4h9.2v9.2h-9.2ZM40.4 0.4h9.2v9.2h-9.2ZM40.4 10.4h9.2v9.2h-9.2ZM40.4 20.4h9.2v9.2h-9.2ZM40.4 30.4h9.2v9.2h-9.2ZM40.4 70.4h9.2v9.2h-9.2ZM50.4 0.4h9.2v9.2h-9.2ZM50.4 10.4h9.2v9.2h-9.2ZM50.4 80.4h9.2v9.2h-9.2ZM60.4 0.4h9.2v9.2h-9.2ZM60.4 30.4h9.2v9.2h-9.2ZM60.4 40.4h9.2v9.2h-9.2ZM60.4 80.4h9.2v9.2h-9.2ZM70.4 0.4h9.2v9.2h-9.2ZM70.4 40.4h9.2v9.2h-9.2ZM70.4 80.4h9.2v9.2h-9.2ZM70.4 90.4h9.2v9.2h-9.2ZM80.4 30.4h9.2v9.2h-9.2ZM80.4 70.4h9.2v9.2h-9.2ZM80.4 80.4h9.2v9.2h-9.2ZM90.4 50.4h9.2v9.2h-9.2ZM90.4 80.4h9.2v9.2h-9.2ZM90.4 90.4h9.2v9.2h-9.2Z"/>
+      <path fill="#0c329e" d="M0.4 20.4h9.2v9.2h-9.2ZM0.4 50.4h9.2v9.2h-9.2ZM0.4 90.4h9.2v9.2h-9.2ZM10.4 40.4h9.2v9.2h-9.2ZM10.4 60.4h9.2v9.2h-9.2ZM10.4 70.4h9.2v9.2h-9.2ZM10.4 90.4h9.2v9.2h-9.2ZM20.4 0.4h9.2v9.2h-9.2ZM20.4 10.4h9.2v9.2h-9.2ZM20.4 30.4h9.2v9.2h-9.2ZM20.4 70.4h9.2v9.2h-9.2ZM30.4 0.4h9.2v9.2h-9.2ZM30.4 10.4h9.2v9.2h-9.2ZM30.4 30.4h9.2v9.2h-9.2ZM30.4 50.4h9.2v9.2h-9.2ZM30.4 60.4h9.2v9.2h-9.2ZM30.4 80.4h9.2v9.2h-9.2ZM40.4 50.4h9.2v9.2h-9.2ZM40.4 80.4h9.2v9.2h-9.2ZM50.4 20.4h9.2v9.2h-9.2ZM50.4 70.4h9.2v9.2h-9.2ZM60.4 50.4h9.2v9.2h-9.2ZM60.4 60.4h9.2v9.2h-9.2ZM60.4 70.4h9.2v9.2h-9.2ZM60.4 90.4h9.2v9.2h-9.2ZM70.4 50.4h9.2v9.2h-9.2ZM70.4 60.4h9.2v9.2h-9.2ZM80.4 10.4h9.2v9.2h-9.2ZM80.4 50.4h9.2v9.2h-9.2ZM80.4 60.4h9.2v9.2h-9.2ZM90.4 10.4h9.2v9.2h-9.2ZM90.4 20.4h9.2v9.2h-9.2ZM90.4 30.4h9.2v9.2h-9.2ZM90.4 40.4h9.2v9.2h-9.2Z"/>
+      <path fill="#1f58df" d="M0.4 10.4h9.2v9.2h-9.2ZM0.4 40.4h9.2v9.2h-9.2ZM10.4 0.4h9.2v9.2h-9.2ZM10.4 10.4h9.2v9.2h-9.2ZM10.4 30.4h9.2v9.2h-9.2ZM20.4 20.4h9.2v9.2h-9.2ZM40.4 40.4h9.2v9.2h-9.2ZM40.4 60.4h9.2v9.2h-9.2ZM50.4 30.4h9.2v9.2h-9.2ZM50.4 60.4h9.2v9.2h-9.2ZM60.4 10.4h9.2v9.2h-9.2ZM60.4 20.4h9.2v9.2h-9.2ZM70.4 10.4h9.2v9.2h-9.2ZM70.4 20.4h9.2v9.2h-9.2ZM80.4 0.4h9.2v9.2h-9.2ZM80.4 20.4h9.2v9.2h-9.2ZM90.4 0.4h9.2v9.2h-9.2ZM90.4 60.4h9.2v9.2h-9.2Z"/>
+    </g>
+  </g>
+  <g id="small">
+    <path d="m0 -20 20 10 -20 10 -20 -10Z" fill="#80b3ff"/>
+    <path d="m0 0 20 -10v20l-20 10Z" fill="#0941d8"/>
+    <path d="m0 0 -20 -10v20l20 10Z" fill="#196cff"/>
+  </g>
+</defs>
+<rect x="1" y="1" width="1278" height="330" rx="18" fill="#0d1117" stroke="#343f50" stroke-width="1.5"/>
+<rect x="645" y="10" width="632" height="312" fill="url(#dots)" mask="url(#mesh)"/>
+<g fill="none" stroke="#60a3ff" stroke-width="2.8" stroke-linejoin="round">
+  <path d="m737 196 120 60 163 -81 159 80 66 -33M793 106l80 40 134 -67 157 79 64 -32" opacity=".44" stroke-dasharray="6 6"/>
+  <path d="M764 250 893 185 801 139M895 186l139 69 131 -65M935 106l-123 61 216 108 155 -77 -83 -42M1089 81l94 47 -94 47" opacity=".58"/>
+  <path d="m858 215 150 -75 160 80M900 235l122 61 85 -42" stroke-width="4"/>
+  <path d="m750 146 87 -44 140 70M1134 234l93 47M1072 84l69 -35" opacity=".68" stroke-dasharray="3 7"/>
+</g>
+<g>
+  <use xlink:href="#spark" x="945" y="51"/><use xlink:href="#spark" x="1230" y="191"/>
+  <use xlink:href="#spark" x="797" y="281"/><use xlink:href="#spark" x="773" y="78" opacity=".55"/>
+  <use xlink:href="#small" transform="translate(837 94) scale(.8)"/>
+  <use xlink:href="#small" transform="translate(1141 49) scale(.57)"/>
+  <use xlink:href="#small" transform="translate(1183 124) scale(.73)"/>
+  <use xlink:href="#small" transform="translate(766 248) scale(.55)"/>
+  <use xlink:href="#small" transform="translate(1227 281) scale(.49)"/>
+  <use xlink:href="#packet" x="897" y="125"/><use xlink:href="#packet" x="1102" y="168"/>
+  <use xlink:href="#packet" x="929" y="180"/><use xlink:href="#packet" x="1067" y="273"/>
+  <path d="m1010 150 90 45 -90 45 -90 -45Z" fill="#60a3ff" opacity=".105"/>
+  <use xlink:href="#box" transform="translate(1010 121) scale(.83)"/>
+  <use xlink:href="#box" transform="translate(855 211) scale(.445)"/>
+  <use xlink:href="#box" transform="translate(1166 213) scale(.405)"/>
+  <use xlink:href="#small" transform="translate(1022 283) scale(1.05)"/>
+</g>
+<style>.small{display:none}@media(max-width:510px){.full{display:none}.small{display:inline}}</style>
+<g class="full" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif">
+  <text x="60" y="134" font-size="78" font-weight="700" letter-spacing="-3" fill="#f0f6fc">Yuqi Guo</text>
+  <text x="63" y="193" font-size="34" letter-spacing="-.6" fill="#bdc9d9">Building reliable backend &amp; AI systems.</text>
+</g>
+<text class="full" x="64" y="249" font-family="SFMono-Regular, Consolas, Menlo, monospace" font-size="22" font-weight="500" fill="#49d691">Goldman Sachs<tspan fill="#6e7681"> · </tspan><tspan fill="#69a7ff">Open source contributor</tspan></text>
+<g class="small" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif">
+  <text x="52" y="137" font-size="104" font-weight="700" letter-spacing="-3" fill="#f0f6fc">Yuqi Guo</text>
+  <text x="55" y="213" font-size="52" letter-spacing="-1" fill="#69a7ff">Backend &amp; AI systems</text>
+  <text x="55" y="273" font-size="39" fill="#49d691">Goldman Sachs · Open source</text>
+</g>
+</svg>
